@@ -3,9 +3,9 @@ name: Update preferred IP lists
 on:
   schedule:
     # Every 6 hours (UTC)
-    - cron: "0 */6 * * *"
-    # Peak-hour extra rounds: 20:00 / 21:00 / 22:00 / 23:00 Beijing = 12:00-15:00 UTC
-    - cron: "0 12,13,14,15 * * *"
+    - cron: "7 */6 * * *"
+    # Peak-hour extra rounds: 20:07 / 21:07 / 22:07 / 23:07 Beijing = 12:00-15:00 UTC
+    - cron: "7 12,13,14,15 * * *"
   workflow_dispatch: {}
 
 permissions:
