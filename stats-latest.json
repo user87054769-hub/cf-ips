@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-18 02:47:02",
+ "bj_time": "2026-12-18 08:58:30",
  "peak": false,
  "pool": 156,
  "sources": {
@@ -9,42 +9,30 @@
   "uouin": 42
  },
  "coverage": {
-  "CT": 6,
-  "CU": 11,
-  "CM": 13,
-  "CN-other": 37,
-  "CN-total": 70
+  "error": "HTTP Error 403: Forbidden"
  },
- "ct_probe_cities": [
-  "Hangzhou",
-  "Dongguan",
-  "Xi'an",
-  "Guangzhou",
-  "Ningbo",
-  "Guilin"
- ],
+ "ct_probe_cities": [],
  "tested": 60,
- "ct_round_stats": {
-  "n": 60,
-  "min": 64.0,
-  "median": 133.0,
-  "p90": 170.0,
-  "max": 173.0,
-  "under100": 29
- },
- "history_rounds": 20,
+ "ct_round_stats": null,
+ "history_rounds": 21,
  "outputs": {
   "ct.txt": {
-   "written": 20,
-   "best_score": 50.0
+   "written": 0,
+   "kept_previous": true,
+   "ranked": 351,
+   "round_ok": 0
   },
   "cu.txt": {
-   "written": 20,
-   "best_score": 161.0
+   "written": 0,
+   "kept_previous": true,
+   "ranked": 289,
+   "round_ok": 0
   },
   "cm.txt": {
-   "written": 20,
-   "best_score": 152.0
+   "written": 0,
+   "kept_previous": true,
+   "ranked": 188,
+   "round_ok": 0
   }
  }
 }
