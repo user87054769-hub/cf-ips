@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-19 20:48:25",
+ "bj_time": "2026-12-19 20:49:47",
  "peak": true,
  "pool": 156,
  "sources": {
@@ -12,25 +12,25 @@
   "CT": 4,
   "CU": 9,
   "CM": 7,
-  "CN-other": 18,
+  "CN-other": 19,
   "CN-total": 39
  },
  "ct_probe_cities": [
   "Shanghai",
   "Hangzhou",
-  "Chongqing",
-  "Xi'an"
+  "Xi'an",
+  "Guangzhou"
  ],
  "tested": 60,
  "ct_round_stats": {
   "n": 60,
-  "min": 60.0,
-  "median": 173.5,
-  "p90": 184.0,
-  "max": 3247.0,
-  "under100": 24
+  "min": 63.0,
+  "median": 151.5,
+  "p90": 1156.0,
+  "max": 1218.0,
+  "under100": 23
  },
- "history_rounds": 24,
+ "history_rounds": 25,
  "outputs": {
   "ct.txt": {
    "written": 20,
