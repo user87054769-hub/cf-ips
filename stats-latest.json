@@ -1,50 +1,50 @@
 {
- "bj_time": "2026-12-19 22:38:03",
- "peak": true,
- "pool": 155,
+ "bj_time": "2026-12-19 23:37:38",
+ "peak": false,
+ "pool": 156,
  "sources": {
   "lancelotrar-top100": 100,
   "ipdb-bestcfv4": 10,
   "cmliu-addressesapi": 4,
-  "uouin": 41
+  "uouin": 42
  },
  "coverage": {
-  "CT": 6,
-  "CU": 7,
-  "CM": 5,
-  "CN-other": 14,
-  "CN-total": 32
+  "CT": 4,
+  "CU": 9,
+  "CM": 6,
+  "CN-other": 13,
+  "CN-total": 33
  },
  "ct_probe_cities": [
-  "Shanghai",
   "Dongguan",
   "Hangzhou",
-  "Xi'an",
-  "Chongqing",
-  "Ningbo"
+  "Guilin",
+  "Chongqing"
  ],
  "tested": 60,
  "ct_round_stats": {
-  "n": 60,
-  "min": 65.0,
-  "median": 177.5,
-  "p90": 218.0,
-  "max": 1237.0,
-  "under100": 24
+  "n": 58,
+  "min": 48.0,
+  "median": 162.0,
+  "p90": 1146.0,
+  "max": 1208.0,
+  "under100": 7
  },
  "history_rounds": 25,
  "outputs": {
   "ct.txt": {
    "written": 20,
-   "best_score": 50.0
+   "best_score": 48.0
   },
   "cu.txt": {
    "written": 20,
    "best_score": 159.0
   },
   "cm.txt": {
-   "written": 20,
-   "best_score": 152.0
+   "written": 0,
+   "kept_previous": true,
+   "ranked": 266,
+   "round_ok": 0
   }
  }
 }
