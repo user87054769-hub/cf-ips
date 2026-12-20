@@ -1,6 +1,6 @@
 {
- "bj_time": "2026-12-20 14:53:52",
- "peak": false,
+ "bj_time": "2026-12-20 20:51:33",
+ "peak": true,
  "pool": 156,
  "sources": {
   "lancelotrar-top100": 100,
@@ -9,30 +9,42 @@
   "uouin": 42
  },
  "coverage": {
-  "error": "HTTP Error 403: Forbidden"
+  "CT": 6,
+  "CU": 10,
+  "CM": 9,
+  "CN-other": 16,
+  "CN-total": 42
  },
- "ct_probe_cities": [],
+ "ct_probe_cities": [
+  "Xi'an",
+  "Guangzhou",
+  "Hangzhou",
+  "Dongguan",
+  "Chongqing",
+  "Shanghai"
+ ],
  "tested": 60,
- "ct_round_stats": null,
+ "ct_round_stats": {
+  "n": 60,
+  "min": 50.0,
+  "median": 157.0,
+  "p90": 172.0,
+  "max": 175.0,
+  "under100": 26
+ },
  "history_rounds": 25,
  "outputs": {
   "ct.txt": {
-   "written": 0,
-   "kept_previous": true,
-   "ranked": 525,
-   "round_ok": 0
+   "written": 20,
+   "best_score": 50.0
   },
   "cu.txt": {
-   "written": 0,
-   "kept_previous": true,
-   "ranked": 455,
-   "round_ok": 0
+   "written": 20,
+   "best_score": 159.0
   },
   "cm.txt": {
-   "written": 0,
-   "kept_previous": true,
-   "ranked": 225,
-   "round_ok": 0
+   "written": 20,
+   "best_score": 75.0
   }
  }
 }
