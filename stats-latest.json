@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-20 20:51:33",
+ "bj_time": "2026-12-20 20:52:45",
  "peak": true,
  "pool": 156,
  "sources": {
@@ -12,8 +12,8 @@
   "CT": 6,
   "CU": 10,
   "CM": 9,
-  "CN-other": 16,
-  "CN-total": 42
+  "CN-other": 17,
+  "CN-total": 43
  },
  "ct_probe_cities": [
   "Xi'an",
@@ -26,17 +26,17 @@
  "tested": 60,
  "ct_round_stats": {
   "n": 60,
-  "min": 50.0,
-  "median": 157.0,
-  "p90": 172.0,
-  "max": 175.0,
-  "under100": 26
+  "min": 71.0,
+  "median": 165.0,
+  "p90": 213.0,
+  "max": 3244.0,
+  "under100": 29
  },
- "history_rounds": 25,
+ "history_rounds": 26,
  "outputs": {
   "ct.txt": {
    "written": 20,
-   "best_score": 50.0
+   "best_score": 60.2
   },
   "cu.txt": {
    "written": 20,
