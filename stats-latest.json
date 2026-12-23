@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-23 02:53:53",
+ "bj_time": "2026-12-23 09:03:25",
  "peak": false,
  "pool": 156,
  "sources": {
@@ -9,29 +9,28 @@
   "uouin": 42
  },
  "coverage": {
-  "CT": 7,
-  "CU": 12,
-  "CM": 12,
-  "CN-other": 39,
-  "CN-total": 72
+  "CT": 6,
+  "CU": 13,
+  "CM": 10,
+  "CN-other": 35,
+  "CN-total": 66
  },
  "ct_probe_cities": [
-  "Chongqing",
-  "Dongguan",
-  "Hangzhou",
-  "Guilin",
   "Xi'an",
-  "Ningbo",
-  "Guangzhou"
+  "Meikeng",
+  "Hangzhou",
+  "Dongguan",
+  "Guilin",
+  "Chongqing"
  ],
  "tested": 60,
  "ct_round_stats": {
-  "n": 60,
-  "min": 72.0,
-  "median": 160.0,
-  "p90": 188.0,
-  "max": 209.0,
-  "under100": 23
+  "n": 59,
+  "min": 64.0,
+  "median": 151.0,
+  "p90": 235.0,
+  "max": 1238.0,
+  "under100": 29
  },
  "history_rounds": 23,
  "outputs": {
@@ -41,11 +40,11 @@
   },
   "cu.txt": {
    "written": 20,
-   "best_score": 163.0
+   "best_score": 161.0
   },
   "cm.txt": {
    "written": 20,
-   "best_score": 168.0
+   "best_score": 166.0
   }
  }
 }
