@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-24 09:00:18",
+ "bj_time": "2026-12-24 15:04:40",
  "peak": false,
  "pool": 156,
  "sources": {
@@ -9,28 +9,27 @@
   "uouin": 42
  },
  "coverage": {
-  "CT": 6,
-  "CU": 12,
+  "CT": 5,
+  "CU": 9,
   "CM": 12,
-  "CN-other": 39,
-  "CN-total": 71
+  "CN-other": 18,
+  "CN-total": 46
  },
  "ct_probe_cities": [
-  "Meikeng",
-  "Ningbo",
   "Hangzhou",
-  "Xi'an",
+  "Nanjing",
+  "Ningbo",
   "Liuzhou",
   "Dongguan"
  ],
  "tested": 60,
  "ct_round_stats": {
-  "n": 59,
-  "min": 44.0,
-  "median": 150.0,
-  "p90": 254.0,
-  "max": 2279.0,
-  "under100": 25
+  "n": 60,
+  "min": 65.0,
+  "median": 107.5,
+  "p90": 173.0,
+  "max": 2165.0,
+  "under100": 30
  },
  "history_rounds": 24,
  "outputs": {
