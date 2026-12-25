@@ -1,5 +1,5 @@
 {
- "bj_time": "2026-12-25 09:01:47",
+ "bj_time": "2026-12-25 15:07:04",
  "peak": false,
  "pool": 156,
  "sources": {
@@ -9,29 +9,25 @@
   "uouin": 42
  },
  "coverage": {
-  "CT": 7,
-  "CU": 12,
-  "CM": 11,
-  "CN-other": 38,
-  "CN-total": 70
+  "CT": 3,
+  "CU": 13,
+  "CM": 9,
+  "CN-other": 17,
+  "CN-total": 43
  },
  "ct_probe_cities": [
-  "Shenzhen",
-  "Hangzhou",
-  "Chongqing",
-  "Meikeng",
   "Liuzhou",
-  "Ningbo",
-  "Dongguan"
+  "Dongguan",
+  "Hangzhou"
  ],
  "tested": 60,
  "ct_round_stats": {
-  "n": 60,
-  "min": 63.0,
-  "median": 169.0,
-  "p90": 263.0,
-  "max": 1293.0,
-  "under100": 27
+  "n": 59,
+  "min": 64.0,
+  "median": 145.0,
+  "p90": 183.0,
+  "max": 5318.0,
+  "under100": 26
  },
  "history_rounds": 22,
  "outputs": {
