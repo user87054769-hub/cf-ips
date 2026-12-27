@@ -1,37 +1,39 @@
 {
- "bj_time": "2026-12-27 21:02:06",
- "peak": true,
- "pool": 156,
+ "bj_time": "2026-12-28 01:59:53",
+ "peak": false,
+ "pool": 46,
  "sources": {
-  "lancelotrar-top100": 100,
-  "ipdb-bestcfv4": 10,
+  "lancelotrar-top100": "fetch-failed: HTTP Error 503: Backend.max_conn reached",
+  "ipdb-bestcfv4": "fetch-failed: HTTP Error 503: Backend.max_conn reached",
   "cmliu-addressesapi": 4,
   "uouin": 42
  },
  "coverage": {
-  "CT": 5,
-  "CU": 9,
-  "CM": 6,
-  "CN-other": 11,
-  "CN-total": 31
+  "CT": 7,
+  "CU": 13,
+  "CM": 12,
+  "CN-other": 44,
+  "CN-total": 79
  },
  "ct_probe_cities": [
-  "Dongguan",
+  "Xi'an",
+  "Nanjing",
   "Hangzhou",
-  "Chongqing",
+  "Meikeng",
   "Guilin",
-  "Xi'an"
+  "Dongguan",
+  "Ningbo"
  ],
- "tested": 60,
+ "tested": 46,
  "ct_round_stats": {
-  "n": 59,
-  "min": 60.0,
-  "median": 175.0,
-  "p90": 1182.0,
-  "max": 1211.0,
-  "under100": 24
+  "n": 43,
+  "min": 50.0,
+  "median": 162.0,
+  "p90": 217.0,
+  "max": 274.0,
+  "under100": 14
  },
- "history_rounds": 20,
+ "history_rounds": 18,
  "outputs": {
   "ct.txt": {
    "written": 20,
@@ -39,7 +41,7 @@
   },
   "cu.txt": {
    "written": 20,
-   "best_score": 164.0
+   "best_score": 162.0
   },
   "cm.txt": {
    "written": 20,
