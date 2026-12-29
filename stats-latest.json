@@ -1,38 +1,37 @@
 {
- "bj_time": "2026-12-30 03:53:29",
+ "bj_time": "2026-12-30 07:29:31",
  "peak": false,
- "pool": 155,
+ "pool": 156,
  "sources": {
   "lancelotrar-top100": 100,
   "ipdb-bestcfv4": 10,
   "cmliu-addressesapi": 4,
-  "uouin": 41
+  "uouin": 42
  },
  "coverage": {
-  "CT": 9,
+  "CT": 8,
   "CU": 12,
   "CM": 12,
   "CN-other": 40,
-  "CN-total": 77
+  "CN-total": 76
  },
  "ct_probe_cities": [
-  "Changsha",
-  "Ningbo",
+  "Hangzhou",
+  "Nanjing",
+  "Meikeng",
   "Shanghai",
   "Dongguan",
-  "Shenzhen",
-  "Meikeng",
-  "Nanjing",
-  "Hangzhou",
-  "Xi'an"
+  "Ningbo",
+  "Xi'an",
+  "Changsha"
  ],
  "tested": 60,
  "ct_round_stats": {
-  "n": 59,
-  "min": 45.0,
-  "median": 149.0,
-  "p90": 158.0,
-  "max": 165.0,
+  "n": 51,
+  "min": 68.0,
+  "median": 75.0,
+  "p90": 172.0,
+  "max": 188.0,
   "under100": 27
  },
  "history_rounds": 11,
@@ -43,11 +42,11 @@
   },
   "cu.txt": {
    "written": 20,
-   "best_score": 163.0
+   "best_score": 158.0
   },
   "cm.txt": {
    "written": 20,
-   "best_score": 43.0
+   "best_score": 42.0
   }
  }
 }
