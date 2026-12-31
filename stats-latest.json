@@ -1,6 +1,6 @@
 {
- "bj_time": "2026-12-31 22:22:59",
- "peak": true,
+ "bj_time": "2027-01-01 03:47:15",
+ "peak": false,
  "pool": 156,
  "sources": {
   "lancelotrar-top100": 100,
@@ -9,28 +9,29 @@
   "uouin": 42
  },
  "coverage": {
-  "CT": 7,
-  "CU": 7,
-  "CM": 7,
-  "CN-other": 19,
-  "CN-total": 41
+  "CT": 8,
+  "CU": 13,
+  "CM": 9,
+  "CN-other": 43,
+  "CN-total": 77
  },
  "ct_probe_cities": [
+  "Cangzhou",
+  "Dongguan",
   "Changsha",
   "Ningbo",
   "Hangzhou",
-  "Dongguan",
-  "Cangzhou",
+  "Guilin",
   "Guangzhou",
-  "Guilin"
+  "Xi'an"
  ],
  "tested": 60,
  "ct_round_stats": {
   "n": 59,
-  "min": 80.0,
-  "median": 168.0,
-  "p90": 1202.0,
-  "max": 2205.0,
+  "min": 58.0,
+  "median": 165.0,
+  "p90": 182.0,
+  "max": 842.0,
   "under100": 28
  },
  "history_rounds": 12,
